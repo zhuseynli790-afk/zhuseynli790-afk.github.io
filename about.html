@@ -23,10 +23,114 @@
       </nav>
     </header>
 
-    <main class="page-content">
-      <section class="page-intro" aria-labelledby="page-title">
-        <p class="eyebrow">Personal portfolio</p>
-        <h1 id="page-title">About</h1>
+    <main class="page-content about-content">
+      <section class="about-hero" aria-labelledby="page-title">
+        <div class="about-hero-copy">
+          <p class="eyebrow">Character record / 001</p>
+          <h1 id="page-title">About Zahra</h1>
+          <p class="about-lead">I am an Electronic Engineering student who is still trying to figure out university life. I describe myself as someone curious about new things, ready to put in effort, make mistakes, and keep going. I am interested in technology and engineering, and I hope to become a successful engineer one day.</p>
+        </div>
+        <div class="about-portrait" aria-label="Profile portrait">
+          <img src="assets/images/profile.jpg" alt="Zahra" width="1080" height="1920">
+          <div class="portrait-label">
+            <span>Player</span>
+            <strong>Zahra</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-grid" aria-label="About Zahra">
+        <div class="about-main">
+          <section class="about-panel" aria-labelledby="education-heading">
+            <header class="panel-heading">
+              <span class="panel-index">01</span>
+              <h2 id="education-heading">Education</h2>
+            </header>
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div>
+                <h3>Electronic Engineering</h3>
+                <p>ADA University</p>
+                <p class="muted-detail">Status: First-year university student</p>
+              </div>
+            </div>
+            <p class="placeholder-note"><strong>Additional education details:</strong> Degree level, start year, expected graduation, and major courses are not currently provided.</p>
+          </section>
+
+          <section class="about-panel" aria-labelledby="skills-heading">
+            <header class="panel-heading">
+              <span class="panel-index">02</span>
+              <h2 id="skills-heading">Skills &amp; Strengths</h2>
+            </header>
+            <div class="skill-tags" aria-label="Known skills and interests">
+              <span>Technology</span>
+              <span>Creativity</span>
+              <span>Learning new skills</span>
+              <span>Persistence</span>
+              <span>Digital logic</span>
+              <span>Logic Gates</span>
+              <span>Microsoft MakeCode</span>
+              <span>Robotics</span>
+              <span>Problem-solving</span>
+              <span>Teaching</span>
+            </div>
+            <p class="placeholder-note"><strong>Additional skills:</strong> Programming languages and formal qualifications are not currently provided.</p>
+          </section>
+
+          <section class="about-panel" aria-labelledby="interests-heading">
+            <header class="panel-heading">
+              <span class="panel-index">03</span>
+              <h2 id="interests-heading">Hobbies &amp; Interests</h2>
+            </header>
+            <ul class="interest-list">
+              <li><span aria-hidden="true">01</span><div><strong>Technology</strong><p>Interest stated in personal introduction.</p></div></li>
+              <li><span aria-hidden="true">02</span><div><strong>Creativity</strong><p>Interest stated in personal introduction.</p></div></li>
+              <li><span aria-hidden="true">03</span><div><strong>Learning new skills</strong><p>Interest stated in personal introduction.</p></div></li>
+              <li><span aria-hidden="true">04</span><div><strong>Engineering</strong><p>Future goal and field of study.</p></div></li>
+              <li class="interest-placeholder"><span aria-hidden="true">05</span><div><strong>Additional hobbies</strong><p>Not currently provided.</p></div></li>
+            </ul>
+          </section>
+        </div>
+
+        <aside class="rpg-card" aria-labelledby="rpg-heading">
+          <header class="rpg-header">
+            <div>
+              <p class="eyebrow">Character profile</p>
+              <h2 id="rpg-heading">Zahra</h2>
+            </div>
+            <span class="rpg-level">PROFILE</span>
+          </header>
+
+          <div class="rpg-avatar" aria-hidden="true">
+            <span>Z</span>
+          </div>
+
+          <div class="rpg-class">
+            <span>Class</span>
+            <strong>Electronic Engineering Student</strong>
+          </div>
+
+          <div class="rpg-stats" aria-label="Character attributes">
+            <button class="rpg-stat is-active" type="button" data-stat="creativity" aria-pressed="true">
+              <span class="stat-heading"><strong>Creativity</strong><small>Stated interest</small></span>
+              <span class="stat-track" aria-hidden="true"><span style="--stat-fill: 60%"></span></span>
+            </button>
+            <button class="rpg-stat" type="button" data-stat="problem-solving" aria-pressed="false">
+              <span class="stat-heading"><strong>Problem-solving</strong><small>Project evidence</small></span>
+              <span class="stat-track" aria-hidden="true"><span style="--stat-fill: 72%"></span></span>
+            </button>
+            <button class="rpg-stat" type="button" data-stat="teamwork" aria-pressed="false">
+              <span class="stat-heading"><strong>Teamwork</strong><small>Not provided</small></span>
+              <span class="stat-track is-placeholder" aria-hidden="true"><span style="--stat-fill: 20%"></span></span>
+            </button>
+            <button class="rpg-stat" type="button" data-stat="curiosity" aria-pressed="false">
+              <span class="stat-heading"><strong>Curiosity</strong><small>Stated strength</small></span>
+              <span class="stat-track" aria-hidden="true"><span style="--stat-fill: 68%"></span></span>
+            </button>
+          </div>
+
+          <p class="rpg-detail" id="rpg-detail" aria-live="polite">Creativity is listed as a personal interest. No performance score is claimed.</p>
+        </aside>
       </section>
     </main>
 
