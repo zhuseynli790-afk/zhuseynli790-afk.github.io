@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b86">
+  <title>Brawl Stars | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="brawl-page">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="site-brand" href="index.html">Portfolio</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="brawlstars.html" aria-current="page">Brawl Stars</a>
+      </nav>
+    </header>
+
+    <main class="page-content brawl-content">
+      <section class="brawl-hero" aria-labelledby="brawl-title">
+        <div class="brawl-hero-copy">
+          <p class="brawl-eyebrow"><span aria-hidden="true">★</span> Player zone / profile 04</p>
+          <h1 id="brawl-title">My Brawl Stars Journey</h1>
+          <p class="brawl-intro-placeholder">[ADD A SHORT INTRODUCTION TO YOUR INTEREST IN BRAWL STARS]</p>
+        </div>
+        <div class="brawl-hero-art" aria-hidden="true">
+          <span class="brawl-art-orbit brawl-art-orbit-one"></span>
+          <span class="brawl-art-orbit brawl-art-orbit-two"></span>
+          <span class="brawl-art-star brawl-art-star-one">✦</span>
+          <span class="brawl-art-star brawl-art-star-two">✦</span>
+          <span class="brawl-art-label">ARCADE<br>PROFILE</span>
+          <span class="brawl-art-title">BRAWL!</span>
+          <span class="brawl-art-caption">PLAYER ONE</span>
+        </div>
+      </section>
+
+      <section class="brawl-section" aria-labelledby="player-profile-title">
+        <header class="brawl-section-heading">
+          <div>
+            <p class="brawl-eyebrow">Game identity</p>
+            <h2 id="player-profile-title">Player Profile</h2>
+          </div>
+          <span class="brawl-section-mark" aria-hidden="true">01</span>
+        </header>
+        <div class="brawl-profile-grid">
+          <article class="brawl-profile-card brawl-profile-name">
+            <span class="brawl-card-label">Player name</span>
+            <strong>[PLAYER NAME]</strong>
+          </article>
+          <article class="brawl-profile-card brawl-profile-tag">
+            <span class="brawl-card-label">Player tag</span>
+            <strong>[PLAYER TAG]</strong>
+          </article>
+          <article class="brawl-profile-card brawl-profile-trophies">
+            <span class="brawl-card-label">Current rank / trophy count</span>
+            <strong>[INSERT DETAILS]</strong>
+          </article>
+          <article class="brawl-profile-card brawl-profile-mode">
+            <span class="brawl-card-label">Favourite game mode</span>
+            <strong>[INSERT DETAILS]</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="brawl-section" aria-labelledby="favourites-title">
+        <header class="brawl-section-heading">
+          <div>
+            <p class="brawl-eyebrow">Pick your fighter</p>
+            <h2 id="favourites-title">Favourite Brawlers</h2>
+          </div>
+          <span class="brawl-section-mark" aria-hidden="true">02</span>
+        </header>
+        <div class="brawl-favourites-grid">
+          <article class="brawl-favourite-card">
+            <div class="brawl-favourite-art" role="img" aria-label="Brawler 1 image placeholder">
+              <span>[BRAWLER IMAGE NEEDED]</span>
+              <span class="brawl-art-number" aria-hidden="true">01</span>
+            </div>
+            <div class="brawl-favourite-copy">
+              <p class="brawl-card-label">Favourite brawler</p>
+              <h3>[FAVOURITE BRAWLER 1 NAME]</h3>
+              <p>[BRAWLER 1 DESCRIPTION NEEDED]</p>
+              <button class="brawl-picker-button" type="button" data-brawl-select aria-pressed="true">Select Brawler 1</button>
+            </div>
+          </article>
+
+          <article class="brawl-favourite-card">
+            <div class="brawl-favourite-art" role="img" aria-label="Brawler 2 image placeholder">
+              <span>[BRAWLER IMAGE NEEDED]</span>
+              <span class="brawl-art-number" aria-hidden="true">02</span>
+            </div>
+            <div class="brawl-favourite-copy">
+              <p class="brawl-card-label">Favourite brawler</p>
+              <h3>[FAVOURITE BRAWLER 2 NAME]</h3>
+              <p>[BRAWLER 2 DESCRIPTION NEEDED]</p>
+              <button class="brawl-picker-button" type="button" data-brawl-select aria-pressed="false">Select Brawler 2</button>
+            </div>
+          </article>
+
+          <article class="brawl-favourite-card">
+            <div class="brawl-favourite-art" role="img" aria-label="Brawler 3 image placeholder">
+              <span>[BRAWLER IMAGE NEEDED]</span>
+              <span class="brawl-art-number" aria-hidden="true">03</span>
+            </div>
+            <div class="brawl-favourite-copy">
+              <p class="brawl-card-label">Favourite brawler</p>
+              <h3>[FAVOURITE BRAWLER 3 NAME]</h3>
+              <p>[BRAWLER 3 DESCRIPTION NEEDED]</p>
+              <button class="brawl-picker-button" type="button" data-brawl-select aria-pressed="false">Select Brawler 3</button>
+            </div>
+          </article>
+        </div>
+
+        <section class="brawl-selector" aria-labelledby="brawl-selector-title">
+          <div class="brawl-selector-art" id="brawl-preview-art" role="img" aria-label="Brawler image placeholder">
+            <span class="brawl-selector-star" aria-hidden="true">✦</span>
+            <span class="brawl-selector-art-label">[BRAWLER IMAGE NEEDED]</span>
+          </div>
+          <div class="brawl-selector-copy">
+            <p class="brawl-eyebrow">Selected brawler</p>
+            <h3 id="brawl-preview-name">[FAVOURITE BRAWLER 1 NAME]</h3>
+            <p id="brawl-preview-description">[BRAWLER 1 DESCRIPTION NEEDED]</p>
+            <p class="brawl-selection-status" id="brawl-selection-status" aria-live="polite">Select a Brawler card to preview it here.</p>
+          </div>
+        </section>
+      </section>
+
+      <section class="brawl-section" aria-labelledby="highlights-title">
+        <header class="brawl-section-heading">
+          <div>
+            <p class="brawl-eyebrow">Personal milestones</p>
+            <h2 id="highlights-title">Achievements &amp; Highlights</h2>
+          </div>
+          <span class="brawl-section-mark" aria-hidden="true">03</span>
+        </header>
+        <div class="brawl-highlights-grid">
+          <article class="brawl-highlight-card">
+            <span class="brawl-highlight-icon" aria-hidden="true">★</span>
+            <div><h3>[GAMING MILESTONE NEEDED]</h3><p>[Add a personal Brawl Stars achievement or milestone.]</p></div>
+          </article>
+          <article class="brawl-highlight-card">
+            <span class="brawl-highlight-icon" aria-hidden="true">✦</span>
+            <div><h3>[GAMING MILESTONE NEEDED]</h3><p>[Add a personal Brawl Stars achievement or milestone.]</p></div>
+          </article>
+          <article class="brawl-highlight-card">
+            <span class="brawl-highlight-icon" aria-hidden="true">◆</span>
+            <div><h3>[GAMING MILESTONE NEEDED]</h3><p>[Add a personal Brawl Stars achievement or milestone.]</p></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-copy">&copy; <span class="current-year">2026</span> Portfolio</p>
+      <a class="github-link" href="https://github.com/zhuseynli790-afk/zhuseynli790-afk.github.io" target="_blank" rel="noopener noreferrer" aria-label="Visit the portfolio repository on GitHub">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.47-.28-5.06-1.24-5.06-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.59 5.23-5.07 5.5.4.35.76 1.03.76 2.08v3.09c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
+        </svg>
+        <span>GitHub</span>
+      </a>
+    </footer>
+  </div>
+</body>
+</html>

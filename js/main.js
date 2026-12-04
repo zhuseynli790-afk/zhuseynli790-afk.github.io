@@ -63,3 +63,35 @@ if (rpgStats.length > 0 && rpgDetail) {
     });
   });
 }
+
+const brawlPickerButtons = Array.from(document.querySelectorAll("[data-brawl-select]"));
+const brawlPreviewName = document.querySelector("#brawl-preview-name");
+const brawlPreviewDescription = document.querySelector("#brawl-preview-description");
+const brawlPreviewArt = document.querySelector("#brawl-preview-art");
+const brawlSelectionStatus = document.querySelector("#brawl-selection-status");
+
+if (brawlPickerButtons.length > 0 && brawlPreviewName && brawlPreviewDescription && brawlPreviewArt && brawlSelectionStatus) {
+  brawlPickerButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const card = button.closest(".brawl-favourite-card");
+      const name = card ? card.querySelector("h3") : null;
+      const description = card ? card.querySelector(".brawl-favourite-copy > p:not(.brawl-card-label)") : null;
+      const artwork = card ? card.querySelector(".brawl-favourite-art") : null;
+
+      if (!name || !description || !artwork) {
+        throw new Error("Brawler selection card is missing its name, description, or image placeholder.");
+      }
+
+      brawlPreviewName.textContent = name.textContent;
+      brawlPreviewDescription.textContent = description.textContent;
+      brawlPreviewArt.setAttribute("aria-label", artwork.getAttribute("aria-label") || "Brawler image placeholder");
+
+      brawlPickerButtons.forEach((candidate) => {
+        const selected = candidate === button;
+        candidate.setAttribute("aria-pressed", String(selected));
+      });
+
+      brawlSelectionStatus.textContent = `${button.textContent} selected.`;
+    });
+  });
+}

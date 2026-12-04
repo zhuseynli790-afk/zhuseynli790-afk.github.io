@@ -941,3 +941,758 @@ h1 {
     transition-duration: 0.01ms !important;
   }
 }
+
+.brawl-page {
+  color-scheme: dark;
+  color: #fff9dc;
+  background:
+    radial-gradient(ellipse at 82% 4%, rgb(79 111 223 / 35%), transparent 32rem),
+    radial-gradient(ellipse at 10% 47%, rgb(43 71 174 / 42%), transparent 30rem),
+    linear-gradient(155deg, #1d37a0, #14256a 55%, #101747);
+}
+
+.brawl-page .site-header,
+.brawl-page .site-footer {
+  border-color: #091136;
+}
+
+.brawl-page .site-brand {
+  color: #fff9dc;
+  font-weight: 850;
+}
+
+.brawl-page .site-nav {
+  gap: 8px;
+}
+
+.brawl-page .site-nav a {
+  padding: 10px 13px;
+  border: 2px solid transparent;
+  border-radius: 9px;
+  color: #dce5ff;
+  font-size: 0.84rem;
+  font-weight: 750;
+}
+
+.brawl-page .site-nav a:hover {
+  color: #ffda39;
+}
+
+.brawl-page .site-nav a[aria-current="page"] {
+  border-color: #10142d;
+  background: #ffda39;
+  box-shadow: 3px 4px 0 #10142d;
+  color: #10142d;
+}
+
+.brawl-page .page-content.brawl-content {
+  display: block;
+  min-height: 0;
+  padding-block: clamp(32px, 6vw, 72px);
+}
+
+.brawl-content {
+  --brawl-yellow: #ffda39;
+  --brawl-cream: #fff9dc;
+  --brawl-ink: #10142d;
+  --brawl-blue: #1d37a0;
+  --brawl-card: #2443b2;
+  --brawl-font: "Segoe UI", Arial, sans-serif;
+}
+
+.brawl-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.72fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 60px);
+  min-height: 330px;
+  margin-bottom: clamp(42px, 7vw, 72px);
+  padding: clamp(28px, 5vw, 58px);
+  overflow: hidden;
+  border: 4px solid var(--brawl-ink);
+  border-radius: 26px;
+  background: linear-gradient(125deg, #3154c5 0%, #233d9e 58%, #1a2e7a 100%);
+  box-shadow: 8px 10px 0 var(--brawl-ink);
+}
+
+.brawl-hero::after {
+  position: absolute;
+  right: -48px;
+  bottom: -62px;
+  width: 210px;
+  height: 210px;
+  transform: rotate(22deg);
+  border: 24px solid rgb(255 255 255 / 5%);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.brawl-hero-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+}
+
+.brawl-eyebrow {
+  margin: 0 0 10px;
+  color: var(--brawl-yellow);
+  font-family: var(--brawl-font);
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.brawl-eyebrow span {
+  margin-right: 5px;
+}
+
+.brawl-hero h1 {
+  color: var(--brawl-cream);
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  font-weight: 950;
+  letter-spacing: -0.07em;
+  line-height: 0.98;
+  text-shadow: 0 4px 0 #10142d, 0 7px 0 rgb(16 20 45 / 28%);
+  text-transform: uppercase;
+}
+
+.brawl-intro-placeholder {
+  width: fit-content;
+  max-width: 560px;
+  margin: 22px 0 0;
+  padding: 12px 15px;
+  transform: rotate(-1deg);
+  border: 2px dashed rgb(255 218 57 / 70%);
+  border-radius: 10px;
+  background: rgb(16 20 45 / 35%);
+  color: #fff2aa;
+  font-family: var(--brawl-font);
+  font-size: 0.86rem;
+  font-weight: 750;
+  line-height: 1.55;
+}
+
+.brawl-hero-art {
+  position: relative;
+  display: grid;
+  min-height: 230px;
+  place-items: center;
+  isolation: isolate;
+}
+
+.brawl-art-orbit {
+  position: absolute;
+  z-index: -1;
+  width: 205px;
+  height: 205px;
+  transform: rotate(-18deg);
+  border: 3px dashed rgb(255 218 57 / 50%);
+  border-radius: 50%;
+}
+
+.brawl-art-orbit-two {
+  width: 158px;
+  height: 158px;
+  transform: rotate(31deg);
+  border: 3px solid rgb(255 255 255 / 17%);
+}
+
+.brawl-art-label,
+.brawl-art-caption {
+  position: absolute;
+  color: #dbe5ff;
+  font-family: var(--brawl-font);
+  font-size: 0.63rem;
+  font-weight: 900;
+  letter-spacing: 0.17em;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.brawl-art-label {
+  top: 4px;
+  right: 4%;
+  transform: rotate(8deg);
+}
+
+.brawl-art-caption {
+  bottom: 1px;
+  left: 8%;
+  color: var(--brawl-yellow);
+  transform: rotate(-8deg);
+}
+
+.brawl-art-title {
+  display: inline-block;
+  padding: 13px 16px 16px;
+  transform: rotate(-8deg);
+  border: 4px solid var(--brawl-ink);
+  border-radius: 15px 20px 14px 18px;
+  background: var(--brawl-yellow);
+  box-shadow: 6px 7px 0 var(--brawl-ink);
+  color: var(--brawl-ink);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 1000;
+  letter-spacing: -0.08em;
+  line-height: 1;
+  text-shadow: 0 2px 0 rgb(255 255 255 / 40%);
+}
+
+.brawl-art-star {
+  position: absolute;
+  color: var(--brawl-yellow);
+  font-size: 2rem;
+  text-shadow: 2px 3px 0 var(--brawl-ink);
+}
+
+.brawl-art-star-one {
+  top: 18%;
+  left: 10%;
+  transform: rotate(-12deg);
+}
+
+.brawl-art-star-two {
+  right: 9%;
+  bottom: 16%;
+  transform: rotate(13deg) scale(0.7);
+}
+
+.brawl-section {
+  margin-top: clamp(38px, 6vw, 64px);
+}
+
+.brawl-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.brawl-section-heading h2 {
+  margin: 0;
+  color: var(--brawl-cream);
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  font-weight: 950;
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+  text-shadow: 0 3px 0 var(--brawl-ink);
+}
+
+.brawl-section-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  transform: rotate(7deg);
+  border: 3px solid var(--brawl-ink);
+  border-radius: 11px;
+  background: var(--brawl-yellow);
+  box-shadow: 3px 4px 0 var(--brawl-ink);
+  color: var(--brawl-ink);
+  font-family: var(--brawl-font);
+  font-size: 0.76rem;
+  font-weight: 950;
+}
+
+.brawl-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.brawl-profile-card {
+  display: flex;
+  min-height: 116px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 18px;
+  transform: rotate(-1deg);
+  border: 3px solid var(--brawl-ink);
+  border-radius: 14px;
+  background: var(--brawl-yellow);
+  box-shadow: 5px 6px 0 var(--brawl-ink);
+  color: var(--brawl-ink);
+  transition: transform 160ms ease;
+}
+
+.brawl-profile-card:nth-child(even) {
+  transform: rotate(1deg);
+  background: #fff2aa;
+}
+
+.brawl-profile-card:hover {
+  transform: translateY(-4px) rotate(0);
+}
+
+.brawl-card-label {
+  color: #36426a;
+  font-family: var(--brawl-font);
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.brawl-profile-card strong {
+  font-family: var(--brawl-font);
+  font-size: clamp(0.92rem, 2vw, 1.12rem);
+  font-weight: 900;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.brawl-favourites-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 18px;
+}
+
+.brawl-favourite-card {
+  min-width: 0;
+  overflow: hidden;
+  transform: rotate(-1deg);
+  border: 4px solid var(--brawl-ink);
+  border-radius: 19px;
+  background: #fff9dc;
+  box-shadow: 6px 7px 0 var(--brawl-ink);
+  color: var(--brawl-ink);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.brawl-favourite-card:nth-child(2) {
+  transform: rotate(1deg);
+}
+
+.brawl-favourite-card:nth-child(3) {
+  transform: rotate(-0.5deg);
+}
+
+.brawl-favourite-card:hover {
+  transform: translateY(-5px) rotate(0);
+  box-shadow: 7px 11px 0 var(--brawl-ink);
+}
+
+.brawl-favourite-art {
+  position: relative;
+  display: grid;
+  min-height: 190px;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 45%, rgb(255 218 57 / 33%), transparent 37%),
+    linear-gradient(145deg, #3458c6, #223783);
+  color: #fff4ad;
+  font-family: var(--brawl-font);
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+.brawl-favourite-art::before,
+.brawl-favourite-art::after {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  transform: rotate(45deg);
+  border: 2px solid rgb(255 255 255 / 17%);
+  content: "";
+}
+
+.brawl-favourite-art::after {
+  width: 82px;
+  height: 82px;
+  transform: rotate(15deg);
+  border-color: rgb(255 218 57 / 45%);
+}
+
+.brawl-favourite-art > span:first-child {
+  z-index: 1;
+  max-width: 72%;
+  padding: 8px;
+  border: 1px dashed rgb(255 255 255 / 64%);
+  border-radius: 8px;
+  background: rgb(16 20 45 / 45%);
+}
+
+.brawl-art-number {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: rgb(255 255 255 / 60%);
+  font-size: 1.1rem;
+  font-weight: 950;
+}
+
+.brawl-favourite-copy {
+  display: flex;
+  min-height: 225px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 18px;
+}
+
+.brawl-favourite-copy .brawl-card-label {
+  color: #606b82;
+}
+
+.brawl-favourite-copy h3,
+.brawl-selector-copy h3 {
+  margin: 7px 0 0;
+  color: var(--brawl-ink);
+  font-size: 1.15rem;
+  font-weight: 950;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.brawl-favourite-copy > p:not(.brawl-card-label) {
+  margin: 10px 0 18px;
+  color: #535e74;
+  font-family: var(--brawl-font);
+  font-size: 0.83rem;
+  line-height: 1.6;
+}
+
+.brawl-picker-button {
+  min-height: 42px;
+  margin-top: auto;
+  padding: 0 14px;
+  border: 3px solid var(--brawl-ink);
+  border-radius: 9px;
+  background: var(--brawl-yellow);
+  box-shadow: 3px 4px 0 var(--brawl-ink);
+  color: var(--brawl-ink);
+  cursor: pointer;
+  font-family: var(--brawl-font);
+  font-size: 0.76rem;
+  font-weight: 900;
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.brawl-picker-button:hover,
+.brawl-picker-button[aria-pressed="true"] {
+  transform: translateY(-2px);
+  background: #ffe976;
+  box-shadow: 3px 6px 0 var(--brawl-ink);
+}
+
+.brawl-selector {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.55fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+  padding: clamp(18px, 4vw, 30px);
+  transform: rotate(0.3deg);
+  border: 4px solid var(--brawl-ink);
+  border-radius: 19px;
+  background: #f9faff;
+  box-shadow: 6px 7px 0 var(--brawl-ink);
+  color: var(--brawl-ink);
+}
+
+.brawl-selector-art {
+  position: relative;
+  display: grid;
+  min-height: 150px;
+  place-items: center;
+  overflow: hidden;
+  border: 3px solid var(--brawl-ink);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #3155c3, #1d327e);
+  color: #fff2a3;
+  font-family: var(--brawl-font);
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+.brawl-selector-star {
+  position: absolute;
+  top: 8px;
+  right: 14px;
+  color: var(--brawl-yellow);
+  font-size: 2.2rem;
+}
+
+.brawl-selector-art-label {
+  max-width: 75%;
+  padding: 8px;
+  border: 1px dashed rgb(255 255 255 / 65%);
+  border-radius: 8px;
+  background: rgb(16 20 45 / 40%);
+}
+
+.brawl-selector-copy .brawl-eyebrow {
+  color: #536ed0;
+}
+
+.brawl-selector-copy h3 {
+  font-size: clamp(1.2rem, 3vw, 1.65rem);
+}
+
+.brawl-selector-copy > p:not(.brawl-eyebrow, .brawl-selection-status) {
+  margin: 10px 0 0;
+  color: #535e74;
+  font-family: var(--brawl-font);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.brawl-selection-status {
+  margin: 12px 0 0;
+  color: #68748a;
+  font-family: var(--brawl-font);
+  font-size: 0.75rem;
+}
+
+.brawl-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.brawl-highlight-card {
+  display: flex;
+  min-height: 110px;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 16px;
+  transform: rotate(0.5deg);
+  border: 3px solid var(--brawl-ink);
+  border-radius: 14px;
+  background: var(--brawl-card);
+  box-shadow: 4px 5px 0 var(--brawl-ink);
+}
+
+.brawl-highlight-card:nth-child(even) {
+  transform: rotate(-0.6deg);
+}
+
+.brawl-highlight-icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  place-items: center;
+  border: 2px solid var(--brawl-ink);
+  border-radius: 9px;
+  background: var(--brawl-yellow);
+  color: var(--brawl-ink);
+  font-size: 1rem;
+}
+
+.brawl-highlight-card h3 {
+  margin: 0;
+  color: var(--brawl-cream);
+  font-family: var(--brawl-font);
+  font-size: 0.82rem;
+  font-weight: 900;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.brawl-highlight-card p {
+  margin: 6px 0 0;
+  color: #d9e2ff;
+  font-family: var(--brawl-font);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.brawl-page .footer-copy {
+  color: #dce5ff;
+}
+
+.brawl-page .github-link {
+  border: 3px solid var(--brawl-ink);
+  background: var(--brawl-yellow);
+  box-shadow: 3px 4px 0 var(--brawl-ink);
+  color: var(--brawl-ink);
+}
+
+.brawl-page .github-link:hover {
+  background: #ffe976;
+}
+
+@media (max-width: 900px) {
+  .brawl-profile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brawl-favourites-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brawl-favourite-card:last-child {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+
+  .brawl-favourite-card:last-child .brawl-favourite-art {
+    min-height: 100%;
+  }
+
+  .brawl-highlights-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .brawl-page .site-header {
+    border-bottom-width: 3px;
+  }
+
+  .brawl-page .site-nav {
+    gap: 5px;
+    padding: 12px;
+    border: 3px solid var(--brawl-ink);
+    border-radius: 13px;
+    background: #1d37a0;
+    box-shadow: 5px 6px 0 var(--brawl-ink);
+  }
+
+  .brawl-page .site-nav a {
+    border-radius: 8px;
+    color: #dce5ff;
+  }
+
+  .brawl-page .site-nav a[aria-current="page"] {
+    color: var(--brawl-ink);
+  }
+
+  .brawl-page .menu-toggle {
+    border: 3px solid var(--brawl-ink);
+    background: var(--brawl-yellow);
+    box-shadow: 3px 4px 0 var(--brawl-ink);
+  }
+
+  .brawl-page .menu-toggle span {
+    background: var(--brawl-ink);
+  }
+
+  .brawl-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(180px, 0.7fr);
+    gap: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .brawl-page .page-shell {
+    width: min(100% - 36px, 1120px);
+  }
+
+  .brawl-page .page-content.brawl-content {
+    padding-block: 34px;
+  }
+
+  .brawl-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    min-height: 0;
+    margin-bottom: 42px;
+    padding: 25px 22px 16px;
+    border-width: 3px;
+    border-radius: 20px;
+    box-shadow: 5px 6px 0 var(--brawl-ink);
+  }
+
+  .brawl-hero h1 {
+    font-size: clamp(2.35rem, 12vw, 3.7rem);
+  }
+
+  .brawl-intro-placeholder {
+    margin-top: 17px;
+    font-size: 0.79rem;
+  }
+
+  .brawl-hero-art {
+    min-height: 195px;
+  }
+
+  .brawl-section {
+    margin-top: 42px;
+  }
+
+  .brawl-section-heading h2 {
+    font-size: clamp(1.55rem, 8vw, 2rem);
+  }
+
+  .brawl-profile-grid,
+  .brawl-favourites-grid,
+  .brawl-highlights-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .brawl-profile-card {
+    min-height: 100px;
+    transform: rotate(-0.5deg);
+  }
+
+  .brawl-profile-card:nth-child(even) {
+    transform: rotate(0.5deg);
+  }
+
+  .brawl-favourite-card,
+  .brawl-favourite-card:nth-child(2),
+  .brawl-favourite-card:nth-child(3) {
+    transform: none;
+  }
+
+  .brawl-favourite-card:last-child {
+    grid-column: auto;
+    display: flex;
+  }
+
+  .brawl-favourite-card:last-child .brawl-favourite-art {
+    min-height: 190px;
+  }
+
+  .brawl-favourite-copy {
+    min-height: 0;
+  }
+
+  .brawl-picker-button {
+    margin-top: 4px;
+  }
+
+  .brawl-selector {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 19px;
+    transform: none;
+    border-width: 3px;
+  }
+
+  .brawl-selector-art {
+    min-height: 170px;
+  }
+
+  .brawl-highlight-card,
+  .brawl-highlight-card:nth-child(even) {
+    min-height: 92px;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brawl-page *,
+  .brawl-page *::before,
+  .brawl-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
